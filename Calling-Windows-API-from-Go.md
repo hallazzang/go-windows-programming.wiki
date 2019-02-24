@@ -18,3 +18,15 @@ You can see there are lots of Windows APIs already defined in
 If you're gonna use only those Windows APIs listed there,
 it's fine and encouraged to just use them. But if you find you need other APIs that are
 not listed there, you should define it by your hands.
+
+## ANSI and Unicode versions of Windows API
+
+If a Windows API takes string as its parameter, there are two different versions of same API.
+As you probably know,
+[ANSI and Unicode versions](https://docs.microsoft.com/en-us/windows/desktop/intl/unicode-in-the-windows-api).
+Strings in Go are basically unicode strings, so we'd use Unicode version of
+Windows API that has `W` prefix(e.g. `MessageBoxW`) most of the time.
+
+## Defining Windows API by Hands
+
+First of all, let's call `MessageBoxW` from Go.
