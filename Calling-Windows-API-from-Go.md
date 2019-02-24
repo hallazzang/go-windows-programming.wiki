@@ -4,7 +4,7 @@ So what I'm gonna list here are just some additional information about it.
 
 ## Should I use `syscall`, or `golang.org/x/sys/windows`?
 
-it's recommended to use `golang.org/x/sys/windows` instead of standard `syscall` if possible:
+It's recommended to use `golang.org/x/sys/windows` instead of standard `syscall` if possible:
 
 > Yes, you should switch to x/sys. Some things crept into syscall under the covers,
 > others went in because it's the job of that package to support the main repo and
