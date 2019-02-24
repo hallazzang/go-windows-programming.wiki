@@ -32,7 +32,7 @@ Windows API that has `W` prefix(e.g. `MessageBoxW`) most of the time.
 I recommend you to have [Windows Data Types](https://docs.microsoft.com/en-us/windows/desktop/winprog/windows-data-types) link in your bookmark bar. It's really helpful in situations like, when you get stuck wondering what `LGRPID` type is.
 
 For common data types that can be found on frequently used Windows APIs,
-I wrote a list of corresponding data type in Go.
+I wrote a list of corresponding data type in Go. See [[Data Type Cheat Sheet]] for details.
 
 ## Defining Windows API by Hands
 
