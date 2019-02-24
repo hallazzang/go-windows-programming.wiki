@@ -27,6 +27,13 @@ As you probably know,
 Strings in Go are basically unicode strings, so we'd use Unicode version of
 Windows API that has `W` prefix(e.g. `MessageBoxW`) most of the time.
 
+# Windows Data Types
+
+I recommend you to have [Windows Data Types](https://docs.microsoft.com/en-us/windows/desktop/winprog/windows-data-types) link in your bookmark bar. It's really helpful in situations like, when you get stuck wondering what `LGRPID` type is.
+
+For common data types that can be found on frequently used Windows APIs,
+I wrote a list of corresponding data type in Go.
+
 ## Defining Windows API by Hands
 
 First of all, let's call `MessageBoxW` from Go.
