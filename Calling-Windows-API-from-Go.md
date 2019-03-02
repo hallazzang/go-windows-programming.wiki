@@ -37,3 +37,7 @@ I wrote a list of corresponding data type in Go. See [[Data Type Cheat Sheet]] f
 ## Defining Windows API by Hands
 
 First of all, let's call `MessageBoxW` from Go.
+
+## Examples
+
+See [examples/syscall](https://github.com/hallazzang/go-windows-programming/tree/master/examples/syscall) for details.
