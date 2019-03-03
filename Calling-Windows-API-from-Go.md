@@ -4,7 +4,7 @@ So what I'm gonna list here are just some additional information about it.
 
 ## Should I use `syscall`, or `golang.org/x/sys/windows`?
 
-It's recommended to use `golang.org/x/sys/windows` instead of standard `syscall` if possible:
+It's recommended using `golang.org/x/sys/windows` instead of standard `syscall` if possible:
 
 > Yes, you should switch to x/sys. Some things crept into syscall under the covers,
 > others went in because it's the job of that package to support the main repo and
@@ -36,7 +36,16 @@ I wrote a list of corresponding data type in Go. See [[Data Type Cheat Sheet]] f
 
 ## Defining Windows API by Hands
 
-First of all, let's call `MessageBoxW` from Go.
+Let's call `MessageBoxW` from Go.
+
+First you need to load system DLLs and find procedures. You can find several ways to do it, but here I'm gonna explain the easiest one:
+
+```go
+libuser32 := windows.NewLazySystemDLL("user32.dll")  # Load 'user32.dll' from Windows system directory
+procMessageBoxW := libuser32.NewProc("MessageBoxW")  # Find 'MessageBoxW' procedure inside the DLL
+```
+
+Notice that we use `LazyDLL` and `LazyProc` here so that our program only loads libraries which it uses through runtime.
 
 ## Examples
 
