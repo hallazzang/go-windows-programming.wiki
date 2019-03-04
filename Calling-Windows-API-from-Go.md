@@ -47,6 +47,16 @@ procMessageBoxW := libuser32.NewProc("MessageBoxW")  // Find 'MessageBoxW' proce
 
 Notice that we use `LazyDLL` and `LazyProc` here so that our program only loads libraries it uses through runtime.
 
+And that's all we need for our first API call.
+We can now call the `MessageBoxW` procedure from `user32.dll` like this:
+
+```go
+procMessageBoxW.Call(0, text, caption, 0)
+```
+
+But, here, as we pass strings to API, we have to convert strings to something that Windows API can understand.
+`golang.org/x/sys/windows.UTF16PtrFromString` is for this purpose.
+
 ## Examples
 
 See [examples/syscall](https://github.com/hallazzang/go-windows-programming/tree/master/examples/syscall) for details.
