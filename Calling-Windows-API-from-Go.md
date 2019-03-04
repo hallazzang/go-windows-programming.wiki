@@ -45,7 +45,7 @@ libuser32 := windows.NewLazySystemDLL("user32.dll")  // Load 'user32.dll' from W
 procMessageBoxW := libuser32.NewProc("MessageBoxW")  // Find 'MessageBoxW' procedure inside the DLL
 ```
 
-Notice that we use `LazyDLL` and `LazyProc` here so that our program only loads libraries which it uses through runtime.
+Notice that we use `LazyDLL` and `LazyProc` here so that our program only loads libraries it uses through runtime.
 
 ## Examples
 
