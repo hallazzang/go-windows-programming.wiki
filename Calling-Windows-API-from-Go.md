@@ -56,6 +56,17 @@ procMessageBoxW.Call(0, text, caption, 0)
 
 But, here, as we pass strings to API, we have to convert strings to something that Windows API can understand.
 `golang.org/x/sys/windows.UTF16PtrFromString` is for this purpose.
+You can use `StringToUTF16Ptr` as well, but documentation says it is deprecated and use `UTF16PtrFromString` instead.
+So here's our code for `text` and `caption`:
+
+```go
+text, err := windows.UTF16PtrFromString("Hello, World!")
+if err != nil { ... }
+caption, err := windows.UTF16PtrFromString("Go Windows Programming")
+if err != nil { ... }
+```
+
+That's it. You can now see message box popping out.
 
 ## Examples
 
