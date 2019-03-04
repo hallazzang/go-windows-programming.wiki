@@ -41,8 +41,8 @@ Let's call `MessageBoxW` from Go.
 First you need to load system DLLs and find procedures. You can find several ways to do it, but here I'm gonna explain the easiest one:
 
 ```go
-libuser32 := windows.NewLazySystemDLL("user32.dll")  # Load 'user32.dll' from Windows system directory
-procMessageBoxW := libuser32.NewProc("MessageBoxW")  # Find 'MessageBoxW' procedure inside the DLL
+libuser32 := windows.NewLazySystemDLL("user32.dll")  // Load 'user32.dll' from Windows system directory
+procMessageBoxW := libuser32.NewProc("MessageBoxW")  // Find 'MessageBoxW' procedure inside the DLL
 ```
 
 Notice that we use `LazyDLL` and `LazyProc` here so that our program only loads libraries which it uses through runtime.
