@@ -82,7 +82,7 @@ Strange, right? But you can still get the reason of failure for that single API 
 by inspecting returned `error` from `Proc.Call`. So here's how I deal with it.
 
 1. If API sets last error(some APIs doesn't), store the returned error in global variable.
-2. Define custom `GetLastError` function, make it return that global variable(if that is not `nil`).
+2. Define custom `GetLastError` function, make it return that global variable(if there was an error).
 
 You can find real implementations and examples in [examples/syscall/lasterror][].
 
