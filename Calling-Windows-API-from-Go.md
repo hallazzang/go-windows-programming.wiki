@@ -68,6 +68,27 @@ if err != nil { ... }
 
 That's it. You can now see message box popping out.
 
+## GetLastError Problem
+
+In general, when your API call fails, you would call `GetLastError` to get the reason.
+But in Go, you can't do it simply with `GetLastError. Let me explain why.
+
+Take a look at [the documentation](https://godoc.org/golang.org/x/sys/windows#Proc.Call).
+It says:
+> The returned error is always non-nil, constructed from the result of GetLastError. ...
+
+This results in the loss of any previous API call errors at the time you call `GetLastError`.
+Strange, right? But you can still get the reason of failure for that single API call,
+by inspecting returned `error` from `Proc.Call`. So here's how I deal with it.
+
+1. If API sets last error(some APIs doesn't), store the returned error in global variable.
+2. Define custom `GetLastError` function, make it return that global variable(if that is not `nil`).
+
+You can find real implementations and examples in [examples/syscall/lasterror][].
+
 ## Examples
 
-See [examples/syscall](https://github.com/hallazzang/go-windows-programming/tree/master/examples/syscall) for details.
+See [examples/syscall][] for details.
+
+[examples/syscall]: https://github.com/hallazzang/go-windows-programming/tree/master/examples/syscall
+[examples/syscall/lasterror]: https://github.com/hallazzang/go-windows-programming/tree/master/examples/syscall/lasterror
