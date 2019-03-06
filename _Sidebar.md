@@ -1,5 +1,6 @@
 ## Content
 
+- [[Home]]
 - [[Calling Windows API from Go]]
 - [[User Interactable Windows Services]]
 - [[Application Packaging]]
