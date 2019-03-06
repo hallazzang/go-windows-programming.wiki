@@ -38,5 +38,11 @@ But if you look carefully the [documentation for `exec.Command`], you can find t
 > you can do the quoting yourself and provide the full command line in SysProcAttr.CmdLine,
 > leaving Args empty.
 
+It says that you need to quote the full command line yourself at some time.
+Keeping that in mind, let's think about this situation.
+You have a full command line from arbitrary source.
+You wish to run this full command line as-is.
+How can you do that with [`os/exec`]?
+
 [`os/exec`]: https://golang.org/pkg/os/exec/
 [documentation for `exec.Command`]: https://golang.org/pkg/os/exec/#Command?GOOS=windows
