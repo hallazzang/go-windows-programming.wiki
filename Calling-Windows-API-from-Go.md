@@ -86,6 +86,19 @@ by inspecting returned `error` from `Proc.Call`. So here's how I deal with it.
 
 You can find real implementations and examples in [examples/syscall/lasterror][].
 
+## Dealing with 64 bit variables
+
+Did you know that there was a secret feature in `syscall` package?
+Well, it's actually not secret but most of people might not know it.
+Until now we used only the first return value from syscalls like this:
+
+```go
+r1, _, _ := procSomething.Call(...)
+```
+
+Generally the second return value is something that can be ignored.
+But when it comes to dealing with 64 bit APIs, the second value must be used too.
+
 ## Examples
 
 See [examples/syscall][] for details.
