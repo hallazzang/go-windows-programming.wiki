@@ -15,7 +15,7 @@ you have to do more job with session id.
 Personally I prefer to use `WTSEnumerateProcesses` because it's simple and in my work
 I need to know which session the process belongs to.
 
-See [examples/processlist] for details.
+See [example/processlist] for details.
 
 (WIP)
 
@@ -23,4 +23,4 @@ See [examples/processlist] for details.
 [`CreateToolhelp32Snapshot`]: https://docs.microsoft.com/en-us/windows/desktop/api/tlhelp32/nf-tlhelp32-createtoolhelp32snapshot
 [`Process32First`]: https://docs.microsoft.com/en-us/windows/desktop/api/tlhelp32/nf-tlhelp32-process32first
 [`Process32Next`]: https://docs.microsoft.com/en-us/windows/desktop/api/tlhelp32/nf-tlhelp32-process32next
-[examples/processlist]: https://github.com/hallazzang/go-windows-programming/tree/master/examples/processlist
+[example/processlist]: https://github.com/hallazzang/go-windows-programming/tree/master/example/processlist
