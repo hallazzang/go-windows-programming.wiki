@@ -86,7 +86,7 @@ by inspecting returned `error` from `Proc.Call`. So here's how I deal with it.
 
 You can find real implementations and examples in [examples/syscall/lasterror][].
 
-## Dealing with 64 bit variables
+## Dealing with 64 bit arguments on 32 bit machine
 
 Did you know that there was a secret feature in `syscall` package?
 Well, it's actually not secret but most of people might not know it.
