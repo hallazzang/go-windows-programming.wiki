@@ -106,5 +106,5 @@ the second value must be used in combination with the first value.
 
 See [examples/syscall][] for details.
 
-[examples/syscall]: https://github.com/hallazzang/go-windows-programming/tree/master/examples/syscall
-[examples/syscall/lasterror]: https://github.com/hallazzang/go-windows-programming/tree/master/examples/syscall/lasterror
+[examples/syscall]: https://github.com/hallazzang/go-windows-programming/tree/master/example/syscall
+[examples/syscall/lasterror]: https://github.com/hallazzang/go-windows-programming/tree/master/example/syscall/lasterror
