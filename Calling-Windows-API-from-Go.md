@@ -84,7 +84,7 @@ by inspecting returned `error` from `Proc.Call`. So here's how I deal with it.
 1. If API sets last error(some APIs doesn't), store the returned error in global variable.
 2. Define custom `GetLastError` function, make it return that global variable(if there was an error).
 
-You can find real implementations and examples in [examples/syscall/lasterror][].
+You can find real implementations and examples in [example/syscall/lasterror][].
 
 ## Dealing with 64 bit arguments on 32 bit machine
 
@@ -104,7 +104,7 @@ the second value must be used in combination with the first value.
 
 ## Examples
 
-See [examples/syscall][] for details.
+See [example/syscall][] for details.
 
-[examples/syscall]: https://github.com/hallazzang/go-windows-programming/tree/master/example/syscall
-[examples/syscall/lasterror]: https://github.com/hallazzang/go-windows-programming/tree/master/example/syscall/lasterror
+[example/syscall]: https://github.com/hallazzang/go-windows-programming/tree/master/example/syscall
+[example/syscall/lasterror]: https://github.com/hallazzang/go-windows-programming/tree/master/example/syscall/lasterror
