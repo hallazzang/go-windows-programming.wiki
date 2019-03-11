@@ -96,8 +96,11 @@ Until now we used only the first return value from syscalls like this:
 r1, _, _ := procSomething.Call(...)
 ```
 
-Generally the second return value is something that can be ignored.
-But when it comes to dealing with 64 bit APIs, the second value must be used too.
+Most of the time second return value will be just `0`, and is something that can be ignored.
+But when it comes to dealing with 64 bit APIs on 32 bit machine,
+the second value must be used in combination with the first value.
+
+(WIP)
 
 ## Examples
 
