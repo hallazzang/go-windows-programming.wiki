@@ -1,6 +1,6 @@
-You probably know how to execute external command in Go.
-Yes, it's [`os/exec`][] that does the job.
-Here's a simple example using this package:
+You probably know how to execute external commands in Go.
+Correct, it's [`os/exec`][] that does the job.
+Here's a simple example using it:
 
 ```go
 package main
@@ -14,11 +14,11 @@ func main() {
 }
 ```
 
-This program runs *notepad.exe* with argument `"foo.txt"`.
+This code runs *notepad.exe* with argument `"foo.txt"`.
 You can see a Notepad window pops up and ask you whether to create a new file with name *foo.txt* or not.
 
 Okay then, is it possible to pass a string argument for filename that contains spaces?
-Try yourself:
+Try it yourself:
 
 ```go
 if err := exec.Command("notepad", "foo bar baz.txt"); err != nil {
@@ -26,7 +26,7 @@ if err := exec.Command("notepad", "foo bar baz.txt"); err != nil {
 }
 ```
 
-It works well. Actually, [`os/exec`][] automatically quotes arguments for us.
+It works well. Actually, [`os/exec`][] automatically quotes arguments under the hood.
 So most of the time, simply passing string arguments to `exec.Command*` function is enough.
 But if you look carefully the [documentation for `exec.Command`], you can find this note:
 
