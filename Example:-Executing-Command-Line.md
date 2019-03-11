@@ -82,5 +82,7 @@ if err := cmd.Run(); err != nil {
 }
 ```
 
+It works well. I hope this trick to be documented offically.
+
 [`os/exec`]: https://golang.org/pkg/os/exec/
 [documentation for `exec.Command`]: https://golang.org/pkg/os/exec/#Command?GOOS=windows
